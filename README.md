@@ -1,5 +1,5 @@
 # Sai Srikar B
-### Second-year · AI & Data Science · Cybersecurity Honours Track
+### Second-year · AI & Data Science
 **Rajalakshmi Engineering College, Chennai** — SGPA 8.98
 
 ---
@@ -12,8 +12,6 @@ Learning ML and deep learning from first principles — the math underneath the 
 
 Working through DSA systematically — NeetCode 150, Python, no shortcuts.
 
-Cybersecurity Honours running in parallel — penetration testing labs, TryHackMe, Metasploit, aimed at where ML and security actually intersect.
-
 ---
 
 ## Stack
@@ -23,7 +21,6 @@ Languages     Python · Java · C · SQL
 Backend       FastAPI · Flask · Streamlit
 AI / ML       PyTorch · NumPy · Pandas · Polars · scikit-learn · LangChain · LangGraph
 AI Infra      Ollama · ChromaDB · RAG · Docling
-Security      Kali Linux · Metasploit · Nmap · Wireshark
 Tools         Git · Docker · Linux · SQLite
 ```
 
@@ -39,21 +36,12 @@ Tools         Git · Docker · Linux · SQLite
 - [`TensorTonic-Solutions`](https://github.com/Saisrikar20/TensorTonic-Solutions) — from-scratch NumPy implementations of core ML and deep learning algorithms on TensorTonic
 - [`ml-projects-portfolio`](https://github.com/Saisrikar20/ml-projects-portfolio) & [`DeepLearning`](https://github.com/Saisrikar20/DeepLearning) — end-to-end ML/DL pipelines and from-scratch neural network building blocks
 - [`neetcode-submissions`](https://github.com/Saisrikar20/neetcode-submissions) — documented problem-solving, not just solutions
-- [`PortScanner`](https://github.com/Saisrikar20/PortScanner) — multithreaded TCP port scanner in Python
-
----
-
-## Certifications
-
-- [Google Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/0XWXRWJFNFPE)
-- [IBM Ethical Hacking with Kali Linux](https://coursera.org/verify/KV1Y6TWUB2SL)
-- [IBM Exploitation & Penetration Testing with Metasploit](https://coursera.org/verify/SGY8FKHUOTDR)
 
 ---
 
 ## Where I'm Headed
 
-Masters in AI Security Engineering.
+Masters in AI Engineering.
 The plan is long. The work starts now.
 
 ---
@@ -61,4 +49,3 @@ The plan is long. The work starts now.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saisrikarb/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=flat-square&logo=googlechrome&logoColor=white)](https://saisrikar20.github.io)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/saisrikar07)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/saisrikar)
