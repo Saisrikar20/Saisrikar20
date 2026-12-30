@@ -31,9 +31,13 @@ Tools         Git · Docker · Linux · SQLite
 
 ## Building
 
+- [`RoMi`](https://github.com/Saisrikar20/RoMi) — on-premises, hybrid-RAG manufacturing knowledge assistant with FastAPI, React A2UI/AG-UI streaming, Docling + PyMuPDF OCR, ChromaDB + SQLite FTS5 retrieval, and local Ollama models
 - [`DocMind`](https://github.com/Saisrikar20/DocMind) — document AI & decoupled RAG platform with Docling structural parsing, ChromaDB vector store, and dual-engine local/cloud LLM routing (Ollama, NVIDIA NIM, OpenAI)
 - [`MailShield-AI`](https://github.com/Saisrikar20/MailShield-AI) — privacy-first, fully offline inbox classifier using a local dual-model Ollama ensemble (phi3 + mistral) with a custom RAG engine for context retrieval
-- [`ml-projects-portfolio`](https://github.com/Saisrikar20/ml-projects-portfolio) — hands-on ML projects, built and debugged from scratch
+- [`ultron`](https://github.com/Saisrikar20/ultron) — local AI agent & voice suite built with Ollama and LangChain/LangGraph, featuring persistent SQLite memory, local RAG, screen vision, and offline speech I/O
+- [`gamelap`](https://github.com/Saisrikar20/gamelap) — lightweight, always-on-top system telemetry & media overlay in native Rust (`eframe`/`egui`, NVML) and Python (`PySide6`)
+- [`TensorTonic-Solutions`](https://github.com/Saisrikar20/TensorTonic-Solutions) — from-scratch NumPy implementations of core ML and deep learning algorithms on TensorTonic
+- [`ml-projects-portfolio`](https://github.com/Saisrikar20/ml-projects-portfolio) & [`DeepLearning`](https://github.com/Saisrikar20/DeepLearning) — end-to-end ML/DL pipelines and from-scratch neural network building blocks
 - [`neetcode-submissions`](https://github.com/Saisrikar20/neetcode-submissions) — documented problem-solving, not just solutions
 - [`PortScanner`](https://github.com/Saisrikar20/PortScanner) — multithreaded TCP port scanner in Python
 
